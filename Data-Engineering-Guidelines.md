@@ -1,1 +1,0 @@
-This wiki is a central resource for the Data Engineering team at Diriyah. It includes guidelines, processes, and tools to help manage and deliver high-quality data solutions. Use it to find information on roles, integration, quality, compliance, and more. Let's keep building reliable and scalable data systems together.
