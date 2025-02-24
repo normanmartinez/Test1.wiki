@@ -2,7 +2,7 @@ The **Azure Data-Engineering-Space** section provides an overview of the resourc
 
 This section ensures transparency and highlights how each resource supports the data workflows and architecture.
 
-#### **Purpose of this Section**
+**Purpose of this Section**
 
 1.  **Documentation:** Provide a detailed inventory of all Azure resources within the resource group, including their configurations and dependencies.
 
